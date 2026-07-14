@@ -20,6 +20,6 @@ Audio: speechService.ts (Unified Audio Orchestrator).
 ⚡ Características Principales
 Interfaz purista de alto contraste (10-color neon palette).
 
-Gestión de sesiones (30 minutos).
+Gestión de sesiones: 30 minutos (usuarios premium) / Infinitas (usuarios gratuitos sin anuncios).
 
 Integración de pagos con Mercado Pago.
